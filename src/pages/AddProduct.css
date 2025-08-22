@@ -1,0 +1,55 @@
+.add-product-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.add-product-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.add-product-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-product-container label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.add-product-container input,
+.add-product-container textarea,
+.add-product-container select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.add-product-container textarea {
+  resize: vertical;
+}
+
+.add-product-container button {
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+  background-color:  #e8c47b91;
+  color: gray;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-product-container button:hover {
+  background-color: #e8c47bf4;
+}
